@@ -203,6 +203,8 @@ function initializeForms() {
           message = "Please fill out this field.";
         } else if (field.type === "date" && value && field.min && value < field.min) {
           message = "Please choose today or a future date.";
+        } else if (field.type === "tel" && value && !/^[0-9+().\s-]{7,20}$/.test(value)) {
+          message = "Please enter a valid phone number.";
         } else if (value && !field.checkValidity()) {
           if (field.type === "tel") message = "Please enter a valid phone number.";
           else if (field.minLength > 0 && value.length < field.minLength) message = `Please enter at least ${field.minLength} characters.`;

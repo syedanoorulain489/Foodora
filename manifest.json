@@ -1,0 +1,18 @@
+{
+  "name": "FOODORA Fine Dining",
+  "short_name": "FOODORA",
+  "description": "Seasonal ingredients, thoughtful cooking, and memorable fine dining.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#5b1725",
+  "icons": [
+    {
+      "src": "./icons/foodora-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

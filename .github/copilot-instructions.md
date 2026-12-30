@@ -15,6 +15,8 @@ FOODORA is a premium restaurant website implemented as five static HTML pages wi
 - Match existing naming and formatting; make surgical, directly relevant edits.
 - Keep all local page and asset references deployment-safe and relative.
 - Forms are client-side demonstrations only. Do not state or imply that a real booking or message was submitted.
+- Reservation and contact forms open prefilled WhatsApp drafts; visitors must review and press Send themselves. Do not store names, phone numbers, addresses, or message text in Local Storage.
+- Keep saved menu selections and non-personal reservation preferences in Local Storage, and preserve the FOODORA PWA manifest/offline support.
 
 ## File structure
 - `index.html`: home page and featured dishes
@@ -37,3 +39,4 @@ FOODORA is a premium restaurant website implemented as five static HTML pages wi
 - Test responsive navigation, category filtering, add/clear basket, back-to-top, valid and invalid form submissions, and browser console output.
 - Inspect desktop, tablet, and mobile layouts; verify image availability and alt text.
 - As a static GitHub Pages site, test locally by opening `index.html` or serving the project folder with any simple static file server. No compilation is expected.
+- Verify service-worker and install behavior over HTTPS or localhost; `file://` does not support service workers.

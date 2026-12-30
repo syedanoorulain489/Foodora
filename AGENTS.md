@@ -21,7 +21,7 @@ FOODORA is a static, responsive, multi-page restaurant website built with HTML5,
 
 ## File structure
 - `index.html` — home page
-- `menu.html` — filterable menu and in-memory demo basket
+- `menu.html` — filterable menu and locally saved demo basket
 - `about.html` — story, mission, chef, and gallery
 - `reservation.html` — validated reservation demonstration
 - `contact.html` — contact details, hours, location, and validated demo form

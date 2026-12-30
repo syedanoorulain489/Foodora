@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "foodora-static-v1";
+const CACHE_NAME = "foodora-static-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -12,6 +12,8 @@ const CORE_ASSETS = [
   "./style.css",
   "./script.js",
   "./manifest.json",
+  "./icons/foodora-192.png",
+  "./icons/foodora-512.png",
   "./icons/foodora-icon.svg"
 ];
 
